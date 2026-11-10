@@ -51,7 +51,7 @@ This project involved the **end-to-end design and development** of the [ankaeği
 ## 👤 Author
 
 **Osman Manay** — Applied Economist & Data Analyst  
-[LinkedIn](https://linkedin.com/in/osman-manay-48b3171ba) · [GitHub](https://github.com/pars1905)
+[LinkedIn](https://linkedin.com/in/osman-m-48b3171ba) · [GitHub](https://github.com/pars1905)
 
 ---
 
